@@ -20,10 +20,6 @@ export async function ClaudeAPI(messages: any[]): Promise<string> {
       ConfigKeys.CLAUDE_MODEL,
       'claude-sonnet-4-5'
     );
-    const temperature = configManager.getConfig<number>(
-      ConfigKeys.CLAUDE_TEMPERATURE,
-      0.7
-    );
 
     const anthropic = new Anthropic({ apiKey });
 
@@ -38,7 +34,6 @@ export async function ClaudeAPI(messages: any[]): Promise<string> {
     const response = await anthropic.messages.create({
       model,
       max_tokens: 1024,
-      temperature,
       system: systemMessage?.content,
       messages: conversationMessages
     });

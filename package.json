@@ -2,7 +2,7 @@
   "name": "ai-commit",
   "displayName": "AI Commit",
   "description": "Use OpenAI/Gemini/Claude/Azure API to review Git changes, generate conventional commit messages that meet the conventions, simplify the commit process, and keep the commit conventions consistent.",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "engines": {
     "node": ">=16",
     "vscode": "^1.77.0"
@@ -197,13 +197,6 @@
           "type": "string",
           "default": "claude-sonnet-4-5-20250929",
           "description": "Claude Model to use"
-        },
-        "ai-commit.CLAUDE_TEMPERATURE": {
-          "type": "number",
-          "default": 0.7,
-          "minimum": 0,
-          "maximum": 1,
-          "description": "Claude temperature setting (0-1). Controls randomness."
         }
       },
       "title": "AI Commit"
